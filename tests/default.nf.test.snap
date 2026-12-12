@@ -154,8 +154,8 @@
                     "samtools": "1.23.1"
                 },
                 "PRETEXTMAP_STANDRD": {
-                    "PretextMap": "0.2.4",
-                    "samtools": 1.23
+                    "PretextMap": "1.1.0",
+                    "samtools": 1.25
                 },
                 "PRETEXT_INGEST_SNDRD": {
                     "PretextGraph": "0.0.9",
@@ -209,7 +209,7 @@
                     "seqtk": "1.4-r122"
                 },
                 "SNAPSHOT_SRES": {
-                    "PretextSnapshot": "0.0.7"
+                    "PretextSnapshot": "0.2.0"
                 },
                 "TABIX_BGZIPTABIX": {
                     "bgzip": 1.21,
@@ -317,10 +317,10 @@
                 "repden_grTriPseu1_1.bed.gz.csi:md5,736b2f22beded41899bef7e07b96fb88"
             ]
         ],
-        "timestamp": "2026-09-29T15:32:51.150541",
+        "timestamp": "2026-12-12T21:12:46.273590804",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.6"
+            "nextflow": "25.10.4"
         }
     }
 }
