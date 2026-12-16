@@ -74,7 +74,7 @@
                 }
             ],
             "name": "sanger-tol/treeval",
-            "version": "1.5.0"
+            "version": "1.5.1"
         },
         {
             "@id": "ro-crate-metadata.json",
@@ -115,7 +115,7 @@
             "url": {
                 "@id": "https://www.nextflow.io/"
             },
-            "version": "!>=25.10.4"
+            "version": "!>=26.10.6"
         },
         {
             "@id": "assets/",
