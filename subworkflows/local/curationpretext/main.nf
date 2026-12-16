@@ -80,7 +80,7 @@ workflow CURATIONPRETEXT {
     //
     CRAM_MAP_ILLUMINA_HIC (
         ch_reference_tuple,
-        ch_hic_reads,
+        ch_hic_reads.map{ meta, file -> tuple([id: meta.id], file) },
         val_selected_aligner,
         val_cram_chunk_size
     )
@@ -122,7 +122,7 @@ workflow CURATIONPRETEXT {
     //              AND WE ONLY NEED 1 JUICER MAP
     //
     for_mapping = mapped_bam
-        .combine(ch_reference_sizes, by: 0)
+        .combine(ch_reference_sizes.map { meta, file -> tuple([id: meta.id], file) }, by: 0)
 
     // Turn off the tools which need pairs files
     CREATE_MAPS_STDRD (

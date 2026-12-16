@@ -1,4 +1,3 @@
-
 process PRETEXTMAP {
     tag "$meta.id"
     label 'process_low'

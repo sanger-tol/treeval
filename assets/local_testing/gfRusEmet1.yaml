@@ -1,0 +1,32 @@
+assembly:
+  assem_level: scaffold
+  sample_id: grRusEmet1
+  latin_name: to_provide_taxonomic_rank
+  defined_class: fungi
+  assem_version: 1
+  project_id: DTOL
+reference_file: /lustre/scratch122/tol/data/c/1/f/8/0/b/Russula_emetica/assembly/draft/gfRusEmet1.20261208/gfRusEmet1.20261208.hap1.decontaminated.fa.gz
+map_order: length
+assem_reads:
+  read_type: hifi
+  read_data:
+    - /lustre/scratch122/tol/data/c/1/f/8/0/b/Russula_emetica/genomic_data/gfRusEmet1/pacbio/fasta/m84309_261128_231512_s3.ccs.Plate_D_300_D02_F--Plate_D_300_D02_R.rmdup.trim.fasta.gz
+  supplementary_data: path
+hic_data:
+  hic_cram:
+    - /lustre/scratch122/tol/data/c/1/f/8/0/b/Russula_emetica/genomic_data/gfRusEmet1/hic-arima2/53249_6#10.cram
+  hic_aligner: bwamem2
+alignment:
+  genesets:
+    - /nfs/treeoflife-01/resources/nextflow/test-data/resources/treeval/TreeValTinyData/gene_alignment_data/fungi/csv_data/LaetiporusSulphureus.gfLaeSulp1-data.csv
+self_comp:
+  motif_len: 0
+intron:
+  size: "50k"
+telomere:
+  teloseq: TTAGGG
+synteny:
+  - /nfs/treeoflife-01/resources/nextflow/test-data/resources/treeval/TreeValTinyData/synteny/fungi/LaetiporusSulphureus.fasta
+busco:
+  lineages_path: /data/tol/resources/busco/latest/
+  lineage: fungi_odb10
