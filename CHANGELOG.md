@@ -3,13 +3,23 @@
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [1.5.2] - Ancient Orion (H2) - UNRELEASED
+## [1.5.2] - Ancient Orion (H2) - [2026-12-17]
 
 Our 18th release for sanger-tol/treeval.
 
 ### Enhancements & Fixes
 
-- Update to use params.juicer to determine juicer process running on HIC_MAPPING.
+- [#524](https://github.com/sanger-tol/treeval/pull/524)Update to use params.juicer to determine juicer process running on HIC_MAPPING.
+- [#521](https://github.com/sanger-tol/treeval/pull/521) Update Pretextmap and Pretextsnapshot version
+- [#522](https://github.com/sanger-tol/treeval/pull/522) Update to CRAMALIGN_BWAMEM2ALIGNHIC to add `-K` to avoid seqpair assertion
+
+### Software dependencies
+
+| Module              | Old Version   | New Versions      |
+| ------------------- | ------------- | ----------------- |
+| pretextmap          | 0.2.4         | 1.1.0             |
+| pretextmap/samtools | 1.23          | 1.25              |
+| pretextsnapshot     | 0.0.7         | 0.2.0             |
 
 ## [1.5.1] - Ancient Orion (H1) - [2026-11-24]
 
