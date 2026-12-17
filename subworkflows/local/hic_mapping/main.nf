@@ -217,7 +217,7 @@ workflow HIC_MAPPING {
     // LOGIC: PREPARE BAMTOBED JUICER INPUT.
     //        BRANCH TO SUBSAMPLE BAM IF LARGER THAN 50G
     //
-    if (val_workflow_setting != "RAPID_TOL" && !val_run_juicer) {
+    if (params.juicer) {
 
         ch_merged_bam = CRAM_MAP_ILLUMINA_HIC.out.bam.branch { meta, bam ->
             def bam_sz = file(bam).size()
