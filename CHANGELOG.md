@@ -9,17 +9,17 @@ Our 18th release for sanger-tol/treeval.
 
 ### Enhancements & Fixes
 
-- [#524](https://github.com/sanger-tol/treeval/pull/524)Update to use params.juicer to determine juicer process running on HIC_MAPPING.
-- [#521](https://github.com/sanger-tol/treeval/pull/521) Update Pretextmap and Pretextsnapshot version
+- [#524](https://github.com/sanger-tol/treeval/pull/524) Update to use params.juicer to determine juicer process running on HIC_MAPPING.
+- [#521](https://github.com/sanger-tol/treeval/pull/521) Update Pretextmap and Pretextsnapshot version. PretextMap now uses the new `vcsqrt` normalisation method.
 - [#522](https://github.com/sanger-tol/treeval/pull/522) Update to CRAMALIGN_BWAMEM2ALIGNHIC to add `-K` to avoid seqpair assertion
 
 ### Software dependencies
 
-| Module              | Old Version   | New Versions      |
-| ------------------- | ------------- | ----------------- |
-| pretextmap          | 0.2.4         | 1.1.0             |
-| pretextmap/samtools | 1.23          | 1.25              |
-| pretextsnapshot     | 0.0.7         | 0.2.0             |
+| Module              | Old Version | New Versions |
+| ------------------- | ----------- | ------------ |
+| pretextmap          | 0.2.4       | 1.1.0        |
+| pretextmap/samtools | 1.23        | 1.25         |
+| pretextsnapshot     | 0.0.7       | 0.2.0        |
 
 ## [1.5.1] - Ancient Orion (H1) - [2026-11-24]
 
