@@ -128,12 +128,12 @@
                     },
                     "pretextmap": {
                         "branch": "master",
-                        "git_sha": "b94e5739438038828eae63cdb55f8d8ac2d99bf6",
+                        "git_sha": "080a517a914c54c32d210adab4e21471b0305079",
                         "installed_by": ["modules"]
                     },
                     "pretextsnapshot": {
                         "branch": "master",
-                        "git_sha": "ab43b6911ab384892fe3753f0ce407b0c23f9d19",
+                        "git_sha": "0189bd5094fe011d4261c5ceaf6c64cdab9d1270",
                         "installed_by": ["modules"]
                     },
                     "samtools/dict": {
