@@ -11,7 +11,6 @@ Our 18th release for sanger-tol/treeval.
 
 - Update to use params.juicer to determine juicer process running on HIC_MAPPING.
 
-
 ## [1.5.1] - Ancient Orion (H1) - [2026-11-24]
 
 Our 17th release for sanger-tol/treeval.
