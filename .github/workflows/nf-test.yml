@@ -74,7 +74,7 @@ jobs:
           - isMain: false
             profile: "singularity"
         NXF_VER:
-          - "26.10.6"
+          - "25.10.4"
           - "latest-everything"
     env:
       NXF_ANSI_LOG: false
