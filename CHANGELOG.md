@@ -3,9 +3,18 @@
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.5.2] - Ancient Orion (H2) - UNRELEASED
+
+Our 18th release for sanger-tol/treeval.
+
+### Enhancements & Fixes
+
+- Update to use params.juicer to determine juicer process running on HIC_MAPPING.
+
+
 ## [1.5.1] - Ancient Orion (H1) - [2026-11-24]
 
-Our 16th release for sanger-tol/treeval.
+Our 17th release for sanger-tol/treeval.
 
 ### Enhancements & Fixes
 
