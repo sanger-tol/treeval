@@ -20,7 +20,7 @@ process PRETEXT_GRAPH {
     def prefix     = task.ext.prefix ?: "${meta.id}"
     def name_list  = track_names instanceof List ? track_names : (track_names != null ? [track_names] : [])
 
-    def track_checks = track_list.withIndex().collect { track_file, i ->
+    def track_checks = tracks.withIndex().collect { track_file, i ->
         def track_name = (i < name_list.size() && name_list[i]) ? name_list[i] : track_file.baseName
         """
         if [ -s "${track_file}" ]; then
